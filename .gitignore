@@ -1,0 +1,13 @@
+# Immagini di installazione: pesanti e scaricabili dal Microsoft Evaluation Center
+*.iso
+
+# Dati reali degli utenti: nel repository c'è solo scripts/utenti.example.csv
+utenti.csv
+
+# Dischi e file delle VM, se mai copiati qui
+*.vdi
+*.vbox
+*.vbox-prev
+
+# Impostazioni locali di Claude Code
+.claude/
