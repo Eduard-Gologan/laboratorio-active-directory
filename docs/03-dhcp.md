@@ -38,3 +38,5 @@ Get-DhcpServerv4Lease -ScopeId 10.10.10.0
 ```
 
 Nella fase 8 CLIENT01 ha ricevuto `10.10.10.100` e compare tra i lease.
+
+![Lease DHCP: 10.10.10.100 assegnato a CLIENT01.corp.internal](../images/fase3-dhcp-lease.png)

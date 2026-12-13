@@ -77,7 +77,7 @@ corp.internal
 │   ├── New-LabUsers.ps1              # crea utenti da CSV: OU del reparto, gruppo, cambio password
 │   ├── Remove-LabUser.ps1            # disattiva, toglie dai gruppi, sposta in Disattivati
 │   └── utenti.example.csv            # 18 utenti di fantasia
-└── images/                           # screenshot delle fasi 8-10
+└── images/                           # screenshot delle fasi 2-10
 ```
 
 ## Setup e riproducibilità

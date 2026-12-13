@@ -52,6 +52,8 @@ icacls C:\Condivisioni\Tecnico
 
 Prima di tutto `hostname` deve dire `FS01`.
 
+![Get-SmbShare su FS01: 4 condivisioni in C:\Condivisioni con AccessBased](../images/fase6-condivisioni.png)
+
 ## Problemi incontrati
 
 - [10. Password di `adm.mario.rossi` dimenticata](troubleshooting.md#10-password-di-admmariorossi-dimenticata-prima-del-join-di-fs01)

@@ -40,6 +40,8 @@ Get-ADGroupMember GG_Tecnico | select Name
 
 Risultato: 18 utenti, 6 in ogni gruppo `GG_`.
 
+![OU Tecnico con i 6 utenti creati dallo script](../images/fase5-utenti-tecnico.png)
+
 ## Problemi incontrati
 
 - [9. Tutte le righe "non valide"](troubleshooting.md#9-new-labusersps1-tutte-le-righe-non-valide)

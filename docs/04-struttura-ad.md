@@ -49,6 +49,10 @@ Get-ADGroupMember DL_Share_Comune_RW
 Get-ADPrincipalGroupMembership adm.mario.rossi | select Name
 ```
 
+![Utenti e computer di AD: le OU sotto Azienda](../images/fase4-ou.png)
+
+![OU Gruppi: 3 gruppi GG_ e 4 gruppi DL_Share_*_RW](../images/fase4-gruppi-agdlp.png)
+
 ## Problemi incontrati
 
 - [7. OU create come gruppi e come oggetto computer](troubleshooting.md#7-ou-create-come-gruppi-e-come-oggetto-computer)

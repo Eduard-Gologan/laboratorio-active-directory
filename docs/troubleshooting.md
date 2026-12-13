@@ -58,6 +58,10 @@ Ogni problema incontrato durante il laboratorio: sintomo, causa, soluzione.
   Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
   ```
 - **Lezione**: AD DS = dominio (accesso utenti, computer, GPO); AD LDS = solo directory LDAP per applicazioni.
+- **Seguito (fase 10)**: a fine laboratorio Server Manager mostrava ancora il ruolo AD LDS e
+  `Get-WindowsFeature ADLDS` diceva `Installed`: la disinstallazione non era mai andata a buon fine. Rimosso con
+  `Uninstall-WindowsFeature ADLDS` (`Success True`, riavvio non necessario). Verificare sempre con
+  `Get-WindowsFeature` dopo aver aggiunto o tolto un ruolo.
 
 ### 5. `dcdiag /q` subito dopo la promozione: DFSREvent e SystemLog non superati
 

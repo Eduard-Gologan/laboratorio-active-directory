@@ -44,6 +44,10 @@ Get-ADDomain | select DNSRoot, NetBIOSName
 
 `nslookup 10.10.10.10` deve rispondere `DC01.corp.internal`.
 
+![Server Manager con i ruoli AD DS, DNS, DHCP e Servizi file](../images/fase2-server-manager.png)
+
+![Gestore DNS: zona diretta corp.internal e zona inversa 10.10.10.in-addr.arpa](../images/fase2-dns-zone.png)
+
 ## Problemi incontrati
 
 - [4. Installato AD LDS invece di AD DS](troubleshooting.md#4-installato-ad-lds-invece-di-ad-ds)

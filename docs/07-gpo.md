@@ -31,6 +31,8 @@ Get-ADDefaultDomainPasswordPolicy | select MinPasswordLength, LockoutThreshold, 
 
 Atteso: 12 / 5 / 15 minuti.
 
+![Gestione Criteri di gruppo: le 5 GPO collegate alle OU](../images/fase7-gpo.png)
+
 Su CLIENT01 (fase 8), con un utente di dominio:
 
 ```cmd
